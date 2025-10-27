@@ -1,0 +1,27 @@
+_______________________________________________________________________
+Version 0.2
+_______________________________________________________________________
+Added Features:
+
+[*] Adding Services and Background Programs.
+
+[*] Adding Media Section with Necessary Protection.
+
+[*] Setting up Cairo Desktop with optional shell replacement.
+
+
+Current Feautures:
+
+[*] Includes: Runtimes, Gamestores, a single Frontend (Playnite, may add more), Utilities, Standalone Emulators and RetroArch.
+
+[*] Uses: Ninite for certain installations, Chris Titus Tech Winutil (Huge fan, by the way!), 7za for extraction.
+
+[*] Cheeky rpg references for feedback. (Yeah, I'm a nerd.)
+
+W.I.P Feautures:
+
+[*] Emulator Bios & Other Emulators in Standalone.
+
+Future Additions:
+
+[*] Possibly a Myrient and Archive.org downloader.
